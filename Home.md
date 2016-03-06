@@ -1,1 +1,5 @@
 # Softverski inženjering 2015/16 - Tim 6 (Tema: Kasa)
+
+Sadržaj:
+
+### **[-Zapisnik sa intervjua](https://github.com/SoftverInzenjeringETFSA/SI2015Tim6/blob/master/Zapisnik.sa.intervjua.pdf)**
