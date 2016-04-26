@@ -5,4 +5,5 @@ Sadržaj:
 * [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim6/blob/master/PONUDA.pdf)
 * [SRS](https://github.com/SoftverInzenjeringETFSA/SI2015Tim6/blob/master/SRS.pdf)
 * [Dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim6/blob/master/Dizajn%20sistema.pdf)
+* [Uputstvo za razvojni tim](https://github.com/SoftverInzenjeringETFSA/SI2015Tim6/blob/master/Uputstvo_za_razvojni_tim.pdf)
 
